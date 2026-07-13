@@ -1,6 +1,8 @@
 package events
 
-import "github.com/shopspring/decimal"
+import (
+	"github.com/shopspring/decimal"
+)
 
 const (
 	OrderCreated EventType = "order.created"
