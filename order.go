@@ -9,10 +9,11 @@ const (
 	OrderUpdated EventType = "order.updated"
 	OrderDeleted EventType = "order.deleted"
 
-	OrderPending   EventType = "order.pending"
-	OrderPaid      EventType = "order.paid"
-	OrderCancelled EventType = "order.cancelled"
-	OrderCompleted EventType = "order.completed"
+	OrderPending       EventType = "order.pending"
+	OrderPaid          EventType = "order.paid"
+	OrderCancelled     EventType = "order.cancelled"
+	OrderPaymentFailed EventType = "order.payment_failed"
+	OrderCompleted     EventType = "order.completed"
 )
 
 type OrderPayload struct {

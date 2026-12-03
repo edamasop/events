@@ -7,6 +7,7 @@ const (
 	PaymentStatusFailed     EventType = "payment.failed"
 	PaymentStatusPending    EventType = "payment.pending"
 	PaymentStatusCancelled  EventType = "payment.cancelled"
+	PaymentStatusRefunded   EventType = "payment.refunded"
 )
 
 type PaymentPayload struct {
